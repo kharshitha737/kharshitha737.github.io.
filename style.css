@@ -119,3 +119,17 @@ form.card:hover { transform:none; }
 .cert h3 { margin-top:0; font-size:1.05rem; }
 .cert p { font:700 .8rem "Space Mono",monospace; color:#ff8fc8; }
 .verify svg { width:14px; height:14px; margin-right:4px; }
+
+/* Phones: one-line swipeable menu, tighter spacing */
+@media (max-width:700px) {
+  nav { flex-wrap:nowrap; overflow-x:auto; gap:20px; padding:12px 16px; scrollbar-width:none; }
+  nav::-webkit-scrollbar { display:none; }
+  nav a, nav strong { white-space:nowrap; flex:none; }
+  nav strong { margin-right:8px; }
+  section { padding:56px 0; scroll-margin-top:50px; }
+  main { padding:0 16px; }
+  h2 { font-size:2rem; }
+  #home { min-height:auto; padding-top:24px; gap:32px; }
+  .ring { width:220px; height:220px; }
+  dialog { padding:16px; }
+}
