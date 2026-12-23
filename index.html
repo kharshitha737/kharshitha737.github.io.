@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harshitha K | AI/ML Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@500;700&family=Poppins:wght@400;600&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="web"></canvas>
+<nav><strong>&gt;_ HK</strong>
+  <a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+</nav>
+<main>
+<section id="home">
+  <div>
+    <h1>Hi, I’m Harshitha K</h1>
+    <div class="roles" id="roles"></div>
+    <p>I build intelligent systems that turn data into decisions: LLM-powered assistants, RAG pipelines, real-time applications and automation workflows. An AI &amp; Data Science graduate (CGPA 9.31), curious about generative AI and technology that creates real impact.</p>
+    <a class="button" href="#projects">View projects</a> <a class="button" href="resume.pdf" download>Download resume</a>
+  </div>
+  <div class="ring"><img data-base="images/profile" alt="Harshitha K"></div>
+</section>
+<section id="about"><h2>About me</h2><div class="two about"><div class="stack"><div class="card stat"><i data-lucide="folder-git-2"></i><div><b>10+</b><span>Projects completed</span></div></div><div class="card stat"><i data-lucide="briefcase"></i><div><b>3</b><span>Internships</span></div></div><div class="card stat"><i data-lucide="award"></i><div><b>10+</b><span>Certifications</span></div></div></div><div class="card bio"><p class="date">BEHIND THE TECH</p>
+<p>I’m an Artificial Intelligence and Data Science graduate from the University of Mysore (CGPA 9.31) with practical experience in AI development, machine learning, data analytics and software engineering.</p>
+<p>My journey is driven by curiosity and continuous learning. Through internships and independent projects I have built LLM-powered applications, trained machine learning models, automated document-processing workflows, analysed large datasets and created interactive web applications.</p>
+<p>I enjoy exploring emerging technologies, experimenting with new approaches and turning technical ideas into working solutions. I learn by building.</p>
+<div class="tags"><span>Generative AI</span><span>LLMs &amp; RAG</span><span>Intelligent Automation</span><span>Data Analytics</span></div></div></div>
+<blockquote class="quote"><i data-lucide="quote"></i>Great engineers don’t just write code. They turn data into decisions and ideas into intelligence.</blockquote></section>
+<section id="experience"><h2>Journey &amp; milestones</h2>
+  <h3><i data-lucide="briefcase"></i> Work experience</h3><div class="timeline" id="work"></div>
+  <h3><i data-lucide="graduation-cap"></i> Education</h3><div class="two">
+  <div class="card"><h3>Bachelor of Engineering</h3><p class="place">Artificial Intelligence &amp; Data Science</p><p>Mysore University School of Engineering</p><p class="cgpa"><b>9.31</b> CGPA</p></div>
+  <div class="card"><h3><i data-lucide="medal"></i> Beyond Academics – A Journey of Excellence</h3>
+    <ul><li>Silver Medalist for academic excellence</li><li>Secured 2nd rank in the third year of engineering</li><li>Consistently maintained outstanding academic performance</li><li>CGPA: 9.71</li></ul>
+    <a class="button" id="medal" target="_blank" rel="noopener">View Silver Medal</a> <a class="button" id="award" target="_blank" rel="noopener">View Award Photo</a></div>
+</div>
+</section>
+<section id="skills"><h2>Technical expertise</h2><div id="tabs"></div><div class="grid small" id="skillGrid"></div></section>
+<section id="projects"><h2>Projects</h2><div class="grid" id="projectGrid"></div></section>
+<section id="certifications"><h2>Certifications</h2><div class="grid mid" id="certGrid"></div></section>
+<section id="contact"><div class="two">
+  <div><p class="date">COLLABORATION</p><h2>Get In Touch</h2>
+    <p>Let’s discuss opportunities, innovative ideas, and exciting AI projects.</p>
+    <p><i data-lucide="mail"></i> <a class="link" href="mailto:kharshitha737@gmail.com">kharshitha737@gmail.com</a></p>
+    <p id="place" hidden><i data-lucide="map-pin"></i> <span></span></p>
+    <p><a class="link" href="https://linkedin.com/in/harshitha-k21" target="_blank">LinkedIn</a> · <a class="link" href="https://github.com/kharshitha737" target="_blank">GitHub</a></p></div>
+  <form class="card" id="form">
+    <label>First name<input name="first_name" required></label>
+    <label>Last name<input name="last_name" required></label>
+    <label class="wide">Email address<input type="email" name="email" required></label>
+    <label class="wide">Your message<textarea name="message" rows="5" required></textarea></label>
+    <button class="button wide">Send Message</button>
+    <p class="wide" id="status" role="status"></p>
+  </form>
+</div></section>
+</main>
+<dialog id="detail"></dialog>
+<dialog id="popup"><button>Close</button><h3></h3><img alt="Certificate"><p></p></dialog>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
